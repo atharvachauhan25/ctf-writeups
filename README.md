@@ -16,7 +16,8 @@ ctf-writeups/
 │   └── agent_t/                     # Agent T
 ├── hackthebox/
 ├── cylabacademy/
-├── portswigger/                 # PortSwigger Web Security Academy labs
+├── portswigger/
+│   └── file_path_traversal_simple_case/  # File path traversal, simple case
 ├── writeup-template.md        # template used for every writeup
 └── README.md
 ```
@@ -44,8 +45,10 @@ ctf-writeups/
 | Challenge | Category | Difficulty | Writeup |
 |-----------|----------|------------|---------|
 
-### PortSwigger Web Security Academy
-Organized in [`./portswigger`](./portswigger/README.md).
+### PortSwigger
+| Lab | Category | Difficulty | Writeup |
+|-----|----------|------------|---------|
+| File path traversal, simple case | Path Traversal | Apprentice | [Link](./portswigger/file_path_traversal_simple_case) |
 
 ## Tools commonly used
 Nmap, Gobuster, Metasploit, Searchsploit, Burp Suite, Wireshark, CyberChef, Hydra
