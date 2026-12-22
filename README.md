@@ -16,6 +16,7 @@ ctf-writeups/
 │   └── agent_t/                     # Agent T
 ├── hackthebox/
 ├── cylabacademy/
+├── portswigger/                 # PortSwigger Web Security Academy labs
 ├── writeup-template.md        # template used for every writeup
 └── README.md
 ```
@@ -42,6 +43,9 @@ ctf-writeups/
 ### CyLabAcademy
 | Challenge | Category | Difficulty | Writeup |
 |-----------|----------|------------|---------|
+
+### PortSwigger Web Security Academy
+Organized in [`./portswigger`](./portswigger/README.md).
 
 ## Tools commonly used
 Nmap, Gobuster, Metasploit, Searchsploit, Burp Suite, Wireshark, CyberChef, Hydra
