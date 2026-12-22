@@ -9,4 +9,4 @@ Individual lab writeups from [PortSwigger Web Security Academy](https://portswig
 ### Server-Side Vulnerabilities (Apprentice)
 | Lab | Topic | Difficulty | Writeup |
 |-----|-------|------------|---------|
-| *None yet* | — | — | — |
+| File path traversal, simple case | Path Traversal | Apprentice | [Link](./01-path-traversal/file_path_traversal_simple_case/README.md) |
