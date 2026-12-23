@@ -17,7 +17,9 @@ ctf-writeups/
 ├── hackthebox/
 ├── cylabacademy/
 ├── portswigger/
-│   └── file_path_traversal_simple_case/  # File path traversal, simple case
+│   ├── file_path_traversal_simple_case/  # File path traversal, simple case
+│   ├── unprotected_admin_functionality/  # Unprotected admin functionality
+│   └── unprotected_admin_functionality_with_unpredictable_url/  # Unprotected admin functionality with unpredictable URL
 ├── writeup-template.md        # template used for every writeup
 └── README.md
 ```
@@ -49,6 +51,8 @@ ctf-writeups/
 | Lab | Category | Difficulty | Writeup |
 |-----|----------|------------|---------|
 | File path traversal, simple case | Path Traversal | Apprentice | [Link](./portswigger/file_path_traversal_simple_case) |
+| Unprotected admin functionality | Access Control | Apprentice | [Link](./portswigger/unprotected_admin_functionality) |
+| Unprotected admin functionality with unpredictable URL | Access Control | Apprentice | [Link](./portswigger/unprotected_admin_functionality_with_unpredictable_url) |
 
 ## Tools commonly used
 Nmap, Gobuster, Metasploit, Searchsploit, Burp Suite, Wireshark, CyberChef, Hydra
